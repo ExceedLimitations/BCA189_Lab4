@@ -42,7 +42,7 @@ In an SPI setup, the **SCK**, **MOSI**, and **MISO** lines are shared. The **CS*
 ---
 
 ## 📂 Repository Contents
-* `SPI_MultiModule_System.ino`: The main Arduino sketch implementing the RFID-to-Matrix logic.
+* `code.ino`: The main Arduino sketch implementing the RFID-to-Matrix logic.
 * `README.md`: Project documentation.
 
 ---
